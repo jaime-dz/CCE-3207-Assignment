@@ -1,0 +1,15 @@
+label,name
+0,Tomato___Early_blight
+1,Tomato___Late_blight
+2,Tomato___Septoria_leaf_spot
+3,Tomato___Leaf_Mold
+4,Tomato___Tomato_Yellow_Leaf_Curl_Virus
+5,Tomato___healthy
+6,Grape___Black_rot
+7,Grape___Esca_(Black_Measles)
+8,Grape___Leaf_blight_(Isariopsis_Leaf_Spot)
+9,Grape___healthy
+10,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot
+11,Corn_(maize)___Common_rust_
+12,Corn_(maize)___Northern_Leaf_Blight
+13,Corn_(maize)___healthy
